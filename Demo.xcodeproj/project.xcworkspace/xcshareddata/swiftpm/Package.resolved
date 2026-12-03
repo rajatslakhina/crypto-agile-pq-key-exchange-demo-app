@@ -1,0 +1,15 @@
+{
+  "originHash" : "aa37dbec0accd3496dd0faab723bb9f24f4e4ca44517cf00ce18b005caa6dc0d",
+  "pins" : [
+    {
+      "identity" : "crypto-agile-pq-key-exchange-kit",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/rajatslakhina/crypto-agile-pq-key-exchange-kit.git",
+      "state" : {
+        "revision" : "033de2b8579310614d71791b5609c8f0b2e65432",
+        "version" : "1.10.0"
+      }
+    }
+  ],
+  "version" : 3
+}

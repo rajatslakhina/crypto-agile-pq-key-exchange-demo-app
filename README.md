@@ -52,7 +52,7 @@ Optional launch arguments (Edit Scheme → Run → Arguments): `-tab negotiation
 ## Verification: exactly what happened
 
 - **Ran on the iOS Simulator.** Built with Xcode 27.2 (27B52) on macOS 27.2.1 against the package resolved from GitHub at **1.10.0** (revision 033de2b, as in the committed `Package.resolved`), installed on an iPhone 17 Pro simulator (iOS 27.2 runtime) and launched six times, once per screenshot above; each launch was still running 8 seconds later when the screenshot was taken (2026-12-03).
-- **CI:** DEMO_CI_LINE
+- **CI:** [GitHub Actions](https://github.com/rajatslakhina/crypto-agile-pq-key-exchange-demo-app/actions) resolves the library from GitHub and builds the app for the iOS Simulator on `macos-26` (Xcode 26.6) on every push to `main` and every pull request. The first run, on the initial commit, was green ([run 47110684516](https://github.com/rajatslakhina/crypto-agile-pq-key-exchange-demo-app/actions/runs/47110684516)): it resolved `CryptoAgility @ 1.10.0` and the build succeeded. CI builds; it doesn't launch the app.
 - **Not done:** no physical-device run, and no UI-test target in this repo. The scenario each screen renders is covered by `LabScenarioTests` in the library, which asserts every row's verdict.
 
 ## Limits of the demo
